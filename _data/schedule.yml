@@ -67,14 +67,6 @@ blocks:
     url: "https://mardefueguitos.info/"
     
   - day: "Lunes"
-    start: "15:00"
-    end: "16:00"
-    rowspan: 2
-    type: "b"
-    title: "HardCuore"
-    url: "https://radiomalvapodcast.wordpress.com/"
-    
-  - day: "Lunes"
     start: "16:30"
     end: "18:30"
     rowspan: 4
@@ -260,22 +252,6 @@ blocks:
     url: "https://www.ivoox.com/podcast-podcast-podcast-linterna-diogenes_sq_f136870_1.html"
     
   - day: "Viernes"
-    start: "13:30"
-    end: "14:30"
-    rowspan: 2
-    type: "a"
-    title: "La Tertulia de las Comadres"
-    url: "/tertulia/"
-    
-  - day: "Viernes"
-    start: "15:00"
-    end: "16:00"
-    rowspan: 2
-    type: "b"
-    title: "Coranimal"
-    url: "https://coranimal.contrabanda.org/"
-    
-  - day: "Viernes"
     start: "19:00"
     end: "20:00"
     rowspan: 2
@@ -340,14 +316,6 @@ blocks:
     url: "https://www.nochederock.com/"
     
   - day: "Domingo"
-    start: "09:30"
-    end: "10:30"
-    rowspan: 2
-    type: "b"
-    title: "Jazz Primitivo"
-    url: "https://podcast.radioalmaina.org/"
-    
-  - day: "Domingo"
     start: "11:00"
     end: "12:00"
     rowspan: 2
@@ -370,14 +338,6 @@ blocks:
     type: "a"
     title: "Los Relatos de Alejandro"
     url: "/alejando/"
-    
-  - day: "Domingo"
-    start: "17:00"
-    end: "18:00"
-    rowspan: 2
-    type: "a"
-    title: "La Tertulia de las Comadres"
-    url: "/tertulia/"
     
   - day: "Domingo"
     start: "21:00"

@@ -17,10 +17,6 @@
 - tipo: podcast
   nombre: Continentes y Contenidos
   url: https://www.ivoox.com/podcast-continentes-contenidos_sq_f11490646_1.html
-  
-- tipo: podcast
-  nombre: Coranimal
-  url: https://coranimal.contrabanda.org/
 
 - tipo: podcast
   nombre: Dale Punki Dale
@@ -89,20 +85,8 @@
   programas:
     - nombre: El Canto de la Tripulación
       url: https://podcast.radioalmaina.org/
-    - nombre: Jazz Primitivo
-      url: https://podcast.radioalmaina.org/
     - nombre: Radio Coctelera
       url: https://podcast.radioalmaina.org/
-
-
-- tipo: radio
-  radio:
-    nombre: Radio Malva
-    url: https://radiomalva.org/
-  programas:
-    - nombre: Hard Quore
-      url: https://radiomalvapodcast.wordpress.com/
-      
       
 - tipo: radio
   radio:
